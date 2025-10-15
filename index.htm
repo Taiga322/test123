@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Website</title>
+  <style>
+/* Tailwind CSS の基本的なスタイルをエミュレート */
+/* https://tailwindcss.com/docs/preflight */
+
+*, ::before, ::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  tab-size: 4;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+}
+
+body {
+  margin: 0;
+  line-height: inherit;
+}
+
+hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+h1, .text-5xl, .text-6xl, h2, .text-4xl, h3, h4 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+b, strong {
+  font-weight: bolder;
+}
+
+code, kbd, samp, pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 1em;
+}
+
+small {
+  font-size: 80%;
+}
+
+sub, sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+
+button, input, optgroup, select, textarea {
+  font-family: inherit;
+  font-size: 100%;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+button, select {
+  text-transform: none;
+}
+
+button, [type='button'], [type='reset'], [type='submit'] {
+  -webkit-appearance: button;
+  background-color: transparent;
+  background-image: none;
+}
+
+:-moz-focusring {
+  outline: auto;
+}
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+progress {
+  vertical-align: baseline;
+}
+
+::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+  height: auto;
+}
+
+[type='search'] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+
+summary {
+  display: list-item;
+}
+
+blockquote, dl, dd, h1, h2, h3, h4, h5, h6, hr, figure, p, pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+ol, ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+[hidden] {
+  display: none;
+}
+
+/* Custom styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #eab308;
+  --secondary: #ca8a04;
+  --accent: #fde047;
+}
+
+body {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: white;
+}
+
+header {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.section {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  margin-bottom: 24px;
+  border-radius: 12px; /* Slightly rounded corners for sections */
+  margin-left: 1rem;
+  margin-right: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+button, .btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+h1, h2, h3 {
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+a {
+  color: var(--accent);
+}
+
+/* Utility classes (Tailwind-like for spacing, flex, etc.) */
+.container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.py-10 {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+}
+
+.py-16 {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.py-20 {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.py-24 {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+.py-32 {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+}
+
+.pt-24 {
+  padding-top: 6rem;
+}
+
+.flex {
+  display: flex;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+
+.text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+}
+
+.text-5xl {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.text-6xl {
+    font-size: 3.75rem;
+    line-height: 1;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-extrabold {
+    font-weight: 800;
+}
+
+.font-semibold {
+    font-weight: 600;
+}
+
+.font-medium {
+    font-weight: 500;
+}
+
+.tracking-wide {
+    letter-spacing: 0.025em;
+}
+
+.mb-4 {
+    margin-bottom: 1rem;
+}
+.mb-6 {
+    margin-bottom: 1.5rem;
+}
+.mb-8 {
+    margin-bottom: 2rem;
+}
+.mb-12 {
+    margin-bottom: 3rem;
+}
+
+.mt-6 {
+    margin-top: 1.5rem;
+}
+
+.space-x-6 > :not([hidden]) ~ :not([hidden]) {
+  margin-left: 1.5rem;
+}
+
+.leading-tight {
+    line-height: 1.25;
+}
+
+.max-w-3xl {
+  max-width: 48rem;
+}
+
+.max-w-4xl {
+    max-width: 56rem;
+}
+
+.opacity-90 {
+    opacity: 0.9;
+}
+
+.opacity-80 {
+    opacity: 0.8;
+}
+
+.fixed {
+  position: fixed;
+}
+
+.top-0 {
+  top: 0;
+}
+
+.left-0 {
+  left: 0;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.z-50 {
+  z-index: 50;
+}
+
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.shadow-xl {
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.shadow-2xl {
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+.shadow-inner {
+    box-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+}
+
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.duration-300 {
+    transition-duration: 300ms;
+}
+
+.hover\:text-accent:hover {
+    color: var(--accent);
+}
+
+.hover\:underline:hover {
+    text-decoration: underline;
+}
+
+.grid {
+  display: grid;
+}
+
+.gap-8 {
+  gap: 2rem;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.transform {
+    transform: var(--tw-transform);
+}
+
+.hover\:scale-105:hover {
+    --tw-scale-x: 1.05;
+    --tw-scale-y: 1.05;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+/* Responsive classes */
+@media (min-width: 768px) {
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .md\:py-24 {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+  .md\:py-32 {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+  .md\:text-5xl {
+      font-size: 3rem;
+      line-height: 1;
+  }
+  .md\:text-6xl {
+      font-size: 3.75rem;
+      line-height: 1;
+  }
+  .md\:text-xl {
+      font-size: 1.25rem;
+      line-height: 1.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+  </style>
+</head>
+<body>
+<header class="py-4 px-6 fixed top-0 left-0 w-full z-50 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center">
+        <h1 class="text-3xl font-bold text-white tracking-wide"><span class="text-accent">S</span>WB 攻略サイト</h1>
+        <nav>
+            <ul class="flex space-x-6">
+                <li><a href="#overview" class="text-white hover:text-accent transition-colors duration-300">概要</a></li>
+                <li><a href="#content" class="text-white hover:text-accent transition-colors duration-300">コンテンツ</a></li>
+                <li><a href="#design" class="text-white hover:text-accent transition-colors duration-300">考慮事項</a></li>
+                <li><a href="#contact" class="text-white hover:text-accent transition-colors duration-300">お問い合わせ</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="pt-24">
+    <section id="hero" class="section text-center py-20 md:py-32 flex items-center justify-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight">シャドウバース ワールズ ビヨンド<br><span class="text-accent">攻略サイト</span></h2>
+            <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 opacity-90">シャドウバース ワールズ ビヨンド（Shadowverse: Worlds Beyond、以下SWB）は、Cygamesが開発中のリアルタイムストラテジーカードゲームで、人気デジタルカードゲーム「シャドウバース」の次世代タイトルとして注目されています。この新タイトルのリリースが近づくにつれ、プレイヤーがゲームを最大限に楽しむための攻略サイトの役割は非常に重要になります。ここでは、SWBの攻略サイトが提供すべきコンテンツと、その設計における考慮事項について考察します。</p>
+            <button class="btn text-lg font-semibold shadow-xl hover:shadow-2xl">攻略を始める！ 🚀</button>
+        </div>
+    </section>
+
+    <section id="overview" class="section py-16 md:py-24">
+        <div class="container mx-auto px-6">
+            <h3 class="text-4xl font-bold text-center mb-12">サイトの目的 ✨</h3>
+            <p class="text-lg text-center max-w-4xl mx-auto opacity-90">攻略サイトの主な目的は、プレイヤーにSWBに関する正確で最新の情報を提供し、ゲームプレイの向上を支援することです。</p>
+        </div>
+    </section>
+
+    <section id="content" class="section py-16 md:py-24">
+        <div class="container mx-auto px-6">
+            <h3 class="text-4xl font-bold text-center mb-12">提供すべきコンテンツの例 📚</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card p-8 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-accent">1. カードデータベース 🃏</h4>
+                    <p class="opacity-90">SWBに登場するすべてのカードのデータ（名前、コスト、スタッツ、タイプ、レアリティ、能力、イラスト）を網羅します。検索機能やフィルタリング機能（クラス、キーワード、コストなど）を充実させ、プレイヤーが目的のカードを素早く見つけられるようにすることが重要です。リリース後も継続的な更新が求められます。</p>
+                </div>
+                <div class="card p-8 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-accent">2. デッキレシピと分析 🧠</h4>
+                    <p class="opacity-90">競技シーンで活躍するデッキや、人気のカジュアルデッキのレシピを詳細に紹介します。各デッキのキーカード、マリガンガイド、有利不利なマッチアップ、プレイングの注意点などを解説し、プレイヤーが自分のプレイスタイルに合ったデッキを見つけたり、既存のデッキを改良したりする手助けをします。ユーザー投稿型コンテンツとして、プレイヤー独自のデッキを共有できる機能も有効です。</p>
+                </div>
+                <div class="card p-8 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-accent">3. ゲームシステム解説 📖</h4>
+                    <p class="opacity-90">SWBの基本的なルールから、特定のキーワード能力の詳細、マナカーブの考え方、盤面コントロールの戦略、新しく導入されるシステム（例：超進化、EPなど）に至るまで、ゲームの仕組みを包括的に解説します。初心者向けのガイドと、上級者向けの応用テクニックの両方を提供することが望ましいです。</p>
+                </div>
+                <div class="card p-8 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-accent">4. ニュースとアップデート情報 📰</h4>
+                    <p class="opacity-90">パッチノート、新カード情報、イベント告知、大会結果など、SWBに関する公式発表や最新情報を速報性を持って提供します。プレイヤーが常に最新のゲーム環境を把握できるように、継続的な更新が不可欠です。</p>
+                </div>
+                <div class="card p-8 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-accent">5. クラス別攻略 🧙‍♀️</h4>
+                    <p class="opacity-90">各クラス（エルフ、ロイヤル、ウィッチなど）の特徴、得意な戦術、相性の良いカードなどを詳しく解説します。各クラスのプレイングガイドや、特定のクラスに対する対策法なども有用です。</p>
+                </div>
+                <div class="card p-8 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-accent">6. 競技シーン情報 🏆</h4>
+                    <p class="opacity-90">大会スケジュール、結果、プロプレイヤーのインタビュー、メタゲーム分析など、競技シーンに特化した情報を提供します。eスポーツとしてSWBを楽しむプレイヤー層には特に価値のあるコンテンツとなります。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="design" class="section py-16 md:py-24">
+        <div class="container mx-auto px-6">
+            <h3 class="text-4xl font-bold text-center mb-12">攻略サイト設計における考慮事項 🛠️</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card p-8 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-accent">1. 情報の正確性と速報性 ⏱️</h4>
+                    <p class="opacity-90">公式情報を基に、常に最新かつ正確な情報を提供することが最も重要です。リリース後の環境変化に迅速に対応できるよう、更新体制を確立する必要があります。</p>
+                </div>
+                <div class="card p-8 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-accent">2. ユーザビリティ 📱</h4>
+                    <p class="opacity-90">直感的で分かりやすいナビゲーション、高速なページ表示、モバイルフレンドリーなデザインは必須です。プレイヤーがストレスなく情報を探し、利用できるようにすることが成功の鍵となります。</p>
+                </div>
+                <div class="card p-8 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-accent">3. コミュニティ機能 🤝</h4>
+                    <p class="opacity-90">コメント機能、フォーラム、ユーザー投稿機能などを設けることで、プレイヤー同士の情報交換や交流を促進し、サイトの活性化を図ることができます。</p>
+                </div>
+                <div class="card p-8 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-accent">4. 多言語対応 🌐</h4>
+                    <p class="opacity-90">グローバル展開を視野に入れるのであれば、日本語だけでなく、英語など複数の言語に対応することで、より多くのプレイヤーにリーチできます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="conclusion" class="section text-center py-20 md:py-32">
+        <div class="container mx-auto px-6">
+            <h3 class="text-4xl md:text-5xl font-extrabold mb-6">SWB攻略サイトはあなたの最高のパートナー！ 🌟</h3>
+            <p class="text-lg md:text-xl max-w-4xl mx-auto mb-8 opacity-90">SWBの攻略サイトは、単なる情報提供の場に留まらず、プレイヤーがゲームを深く理解し、楽しみ、そして上達するための不可欠なパートナーとなるでしょう。質の高いコンテンツと優れたユーザビリティを両立させることで、SWBコミュニティの中心的な存在となり得ます。</p>
+            <button class="btn text-lg font-semibold shadow-xl hover:shadow-2xl">SWBの世界へ飛び込もう！ 🚀</button>
+        </div>
+    </section>
+</main>
+
+<footer id="contact" class="py-10 px-6 text-center bg-secondary shadow-inner">
+    <div class="container mx-auto">
+        <p class="text-white text-lg mb-4">ご意見・ご要望はこちらまで</p>
+        <a href="#" class="text-accent hover:underline text-lg font-medium">contact@swb-guide.com</a>
+        <p class="text-white opacity-80 mt-6">© 2023 Shadowverse Worlds Beyond fan site. All Rights Reserved.</p>
+    </div>
+</footer>
+
+  <script>
+
+  </script>
+</body>
+</html>
